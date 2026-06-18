@@ -1,0 +1,35 @@
+{
+  "name": "z_agent",
+  "private": true,
+  "description": "Z_agent - AI-powered CMO agent for marketing intelligence",
+  "workspaces": [
+    "cli"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=cli",
+    "build:local": "npm run build:local --workspace=cli",
+    "build:staging": "npm run build:staging --workspace=cli",
+    "dev": "npm run dev --workspace=cli",
+    "typecheck": "npm run typecheck --workspace=cli",
+    "z_agent": "node ./cli/bin/z_agent.js",
+    "z_agent:local": "node ./cli/bin/z_agent-local.js",
+    "z_agent:staging": "node ./cli/bin/z_agent-staging.js",
+    "generate": "python3 scripts/generate_marketplace.py && python3 scripts/generate_agents.py"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgentWorld/Z_agent.git"
+  },
+  "keywords": [
+    "geo",
+    "seo",
+    "ai-search",
+    "marketing",
+    "cmo",
+    "agent-skills",
+    "brand-intelligence",
+    "ai-agent",
+    "llm"
+  ]
+}
