@@ -1,0 +1,58 @@
+{
+  "name": "@AgentWorld/z_agent-cli",
+  "version": "0.1.6",
+  "description": "Z_agent - AI-powered CMO agent for marketing intelligence",
+  "bin": {
+    "z_agent": "./bin/z_agent.js",
+    "z_agent-staging": "./bin/z_agent-staging.js",
+    "z_agent-local": "./bin/z_agent-local.js"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "build:local": "npm run build",
+    "build:staging": "npm run build",
+    "local": "node ./bin/z_agent-local.js",
+    "staging": "node ./bin/z_agent-staging.js",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.3.2",
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.1.0",
+    "open": "^11.0.0",
+    "ora": "^8.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgentWorld/Z_agent.git",
+    "directory": "cli"
+  },
+  "keywords": [
+    "geo",
+    "seo",
+    "ai-search",
+    "marketing",
+    "cmo",
+    "cli",
+    "ai-agent",
+    "llm"
+  ]
+}
